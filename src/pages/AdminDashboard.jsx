@@ -19,6 +19,9 @@ const [userdata, setUserData] = useState(null)
     <Link to="/user-management"
     className="mt-4 inline-block rounded-lg bg-emerald-700 px-5 py-3 font-semibold text-white hover:bg-emerald-800"
     >Manage Staff</Link>
+    <Link to="/staff-login"
+    className="mt-4 inline-block rounded-lg bg-teal-700 px-5 py-3 font-semibold text-white hover:bg-teal-800"
+    >Staff Login</Link>
     <button onClick={displaydata}
     className="rounded-lg bg-emerald-700 px-5 py-3 font-semibold text-white hover:bg-emerald-800"
     >DISPLAY ADMIN DATA</button>

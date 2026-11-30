@@ -44,7 +44,7 @@ function StaffLogin() {
     <div className="mb-7 text-center">
     <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-teal-100 text-2xl"></div>
     <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">
-    Cleaning Management System</p>
+    CLEANING MANAGEMENT SYSTEM</p>
     <h1 className="mt-3 text-3xl font-bold text-slate-800">
     Staff Login</h1>
     <p className="mt-2 text-sm text-slate-500">

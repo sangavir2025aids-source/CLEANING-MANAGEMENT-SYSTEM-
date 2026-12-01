@@ -19,7 +19,7 @@ function verifyToken(req, res, next) {
   } catch (error) {
     return res.status(401).json({
       success: false,
-      message: 'Invalid or expired login token',
+      message: "Invalid or expired login token",
     })
   }
 }

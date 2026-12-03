@@ -30,12 +30,7 @@ const userSchema = new mongoose.Schema({
     type: String,
     default: "",
   },
-  staffNumber: {
-  type: String,
-  unique: true,
-  sparse: true,
-  trim: true,
-},
+ 
 });
 
 const User = mongoose.model("User", userSchema);

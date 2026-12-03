@@ -8,8 +8,6 @@ function AdminLogin() {
     username: '',
     password: '',
   })
-
-
   function handlechange(event) {
     setFormdata({
       ...formdata,
